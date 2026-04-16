@@ -1,0 +1,26 @@
+{
+  "name": "one-eleven-remotion",
+  "version": "1.0.0",
+  "description": "ONE ELEVEN — Gerador automático de carrosseis e vídeos para Instagram e TikTok",
+  "scripts": {
+    "start": "npx remotion studio",
+    "render:carousel": "node scripts/render.mjs carousel",
+    "render:reel": "node scripts/render.mjs reel",
+    "post": "node scripts/post.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "@remotion/media-utils": "^4.0.0",
+    "remotion": "^4.0.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "typescript": "^5.0.0"
+  },
+  "remotion": {
+    "entryPoint": "src/index.ts"
+  }
+}
